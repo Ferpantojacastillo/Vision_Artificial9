@@ -8,3 +8,4 @@ Cuadro comparativo: OpenCV, Scikit-learn y YOLO
 |**Desventajas**|No es un modelo de inteligencia artificial por sí mismo y algunas funciones requieren conocimientos de programación.|No está diseñado principalmente para trabajar directamente con imágenes complejas y videos.|Necesita imágenes etiquetadas para entrenarse, puede requerir bastante procesamiento y depende de la calidad de los datos.|
 |**Lenguaje de programación**|Principalmente C++ y Python. También cuenta con interfaces para otros lenguajes.|Python.|Principalmente Python y C++ para distintas implementaciones.|
 
+![[Pasted image 20261129203010.png]]
